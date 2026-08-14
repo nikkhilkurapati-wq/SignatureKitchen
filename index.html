@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Signature Kitchen | Restaurant in Gota, Ahmedabad</title>
+<meta name="description" content="Signature Kitchen is a family-friendly restaurant in Gota, Ahmedabad serving delicious, high-quality food in a warm and elegant dining atmosphere.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;0,900;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Signature Kitchen",
+  "image": "images/exterior-signage-day.jpg",
+  "telephone": "+919898148202",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1st Floor, Magnet Luxuria, 106, Gota - Jagatpur Rd, Gota",
+    "addressLocality": "Ahmedabad",
+    "addressRegion": "Gujarat",
+    "postalCode": "382481",
+    "addressCountry": "IN"
+  },
+  "servesCuisine": ["North Indian", "Continental", "Italian"],
+  "openingHours": ["Mo-Su 12:00-15:00", "Mo-Su 18:00-23:00"],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "500"
+  }
+}
+</script>
+</head>
+<body>
+
+<!-- Scroll progress -->
+<div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar" id="scrollBar"></div></div>
+
+<!-- Custom cursor -->
+<div class="cursor" id="cursor" aria-hidden="true">
+  <div class="cursor__ring"></div>
+  <div class="cursor__dot"></div>
+  <span class="cursor__label" id="cursorLabel"></span>
+</div>
+
+<!-- Skip link -->
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- NAV -->
+<header class="nav" id="siteNav">
+  <div class="nav__inner">
+    <a href="#home" class="nav__logo" data-cursor="OPEN">
+      <span class="nav__logo-mark">SK</span>
+      <span class="nav__logo-text">Signature Kitchen</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#experience">Experience</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+
+    <a class="nav__cta" href="https://www.zomato.com/ahmedabad/signature-kitchen-gota" target="_blank" rel="noopener" data-cursor="ORDER">
+      Order Online
+    </a>
+
+    <button class="nav__burger" id="burgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- MOBILE DRAWER -->
+<div class="drawer" id="mobileDrawer" aria-hidden="true">
+  <div class="drawer__inner">
+    <nav class="drawer__links" aria-label="Mobile">
+      <a href="#home" data-idx="01">Home</a>
+      <a href="#menu" data-idx="02">Menu</a>
+      <a href="#experience" data-idx="03">Experience</a>
+      <a href="#reviews" data-idx="04">Reviews</a>
+      <a href="#gallery" data-idx="05">Gallery</a>
+      <a href="#visit" data-idx="06">Visit Us</a>
+    </nav>
+    <div class="drawer__foot">
+      <a href="tel:+919898148202">09898 148 202</a>
+      <a href="https://www.zomato.com/ahmedabad/signature-kitchen-gota" target="_blank" rel="noopener">Order on Zomato →</a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero__media">
+      <div class="hero__img" id="heroImg" style="background-image:url('images/exterior-signage-night.jpg')"></div>
+      <div class="hero__scrim"></div>
+      <div class="hero__grain"></div>
+    </div>
+
+    <div class="hero__content">
+      <p class="eyebrow eyebrow--light" data-reveal>Signature Kitchen · Gota, Ahmedabad</p>
+      <h1 class="hero__title">
+        <span class="line" data-reveal>Signature</span>
+        <span class="line" data-reveal>Kitchen</span>
+      </h1>
+      <p class="hero__tag" data-reveal>The Place of Flavours</p>
+      <p class="hero__sub" data-reveal>Where exceptional flavours meet warm hospitality.</p>
+
+      <div class="hero__actions" data-reveal>
+        <a href="#menu" class="btn btn--primary" data-cursor="EXPLORE">
+          <span>Explore the Menu</span><i class="arrow"></i>
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Signature+Kitchen+Magnet+Luxuria+Gota+Jagatpur+Rd+Ahmedabad+Gujarat+382481" target="_blank" rel="noopener" class="btn btn--ghost-light" data-cursor="OPEN">
+          <span>Get Directions</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero__rating glass" data-reveal>
+      <span class="stars" aria-hidden="true">★★★★★</span>
+      <span class="hero__rating-text"><strong>5.0</strong> · 500+ Ratings</span>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"><i></i></div>
+    </div>
+  </section>
+
+  <!-- ============ INTRO ============ -->
+  <section class="intro">
+    <div class="intro__inner">
+      <div class="intro__text">
+        <p class="eyebrow">Welcome</p>
+        <h2 class="h2">More Than<br>A Meal.</h2>
+        <p class="intro__body">At Signature Kitchen, every plate is prepared with care, every table is made for connection, and every visit is meant to be remembered.</p>
+
+        <div class="stat-row">
+          <div class="stat">
+            <span class="stat__num" data-count="500" data-suffix="+">0</span>
+            <span class="stat__label">5-Star Ratings</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="2">0</span>
+            <span class="stat__label">Daily Dining<br>Sessions</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num stat__num--text">Family</span>
+            <span class="stat__label">Friendly Dining</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="intro__media">
+        <div class="mask-reveal" data-mask>
+          <img src="images/interior-window.jpg" alt="Sunlit dining area at Signature Kitchen with cane chairs beside large arched windows" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SATISFACTION ============ -->
+  <section class="satisfaction">
+    <div class="satisfaction__media" data-mask-wide>
+      <img src="images/family-dining.jpg" alt="A family enjoying a meal together at Signature Kitchen" loading="lazy">
+    </div>
+    <div class="satisfaction__panel">
+      <p class="eyebrow">Guest Satisfaction</p>
+      <h2 class="h2">Loved At<br>The Table.</h2>
+      <p class="satisfaction__body">Good food brings people together. Great hospitality makes them come back.</p>
+
+      <div class="satisfaction__rating">
+        <span class="stars stars--lg" aria-hidden="true">★★★★★</span>
+        <div class="satisfaction__num">
+          <span data-count="5.0" data-decimal="true">0.0</span><span class="of5"> / 5</span>
+        </div>
+        <p class="satisfaction__count"><span data-count="500" data-suffix="+">0</span> customer ratings</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOD SHOWCASE (signature horizontal pin) ============ -->
+  <section class="dishes" id="dishes">
+    <div class="dishes__pin">
+      <div class="dishes__head">
+        <p class="eyebrow">On The Table</p>
+        <h2 class="h2">Signature Flavours</h2>
+      </div>
+
+      <div class="dishes__stage">
+        <div class="dishes__track" id="dishesTrack">
+
+          <article class="dish" data-index="1">
+            <div class="dish__img"><img src="images/food-cigar-roll.jpg" alt="Mexican Cigar Roll starter plated with fresh vegetables and dip" loading="lazy"></div>
+            <div class="dish__info">
+              <span class="dish__num">01</span>
+              <h3>Mexican Cigar Roll</h3>
+              <p>Crisp, golden, and packed with bold flavour.</p>
+            </div>
+          </article>
+
+          <article class="dish" data-index="2">
+            <div class="dish__img"><img src="images/food-paneer.jpg" alt="Signature Smoky Paneer skewers with green chutney" loading="lazy"></div>
+            <div class="dish__info">
+              <span class="dish__num">02</span>
+              <h3>Signature Smoky Paneer</h3>
+              <p>Rich, smoky and made for sharing.</p>
+            </div>
+          </article>
+
+          <article class="dish" data-index="3">
+            <div class="dish__img"><img src="images/food-kofta.jpg" alt="Malai Kofta in a creamy yellow gravy" loading="lazy"></div>
+            <div class="dish__info">
+              <span class="dish__num">03</span>
+              <h3>Malai Kofta</h3>
+              <p>A gentle, creamy classic done right.</p>
+            </div>
+          </article>
+
+          <article class="dish" data-index="4">
+            <div class="dish__img"><img src="images/food-pasta.jpg" alt="Ravioli pasta plated with olives and basil" loading="lazy"></div>
+            <div class="dish__info">
+              <span class="dish__num">04</span>
+              <h3>Ravioli</h3>
+              <p>Comfort food with an Italian soul.</p>
+            </div>
+          </article>
+
+          <article class="dish" data-index="5">
+            <div class="dish__img"><img src="images/food-chaat.jpg" alt="Palak Patta Chaat topped with yogurt and pomegranate" loading="lazy"></div>
+            <div class="dish__info">
+              <span class="dish__num">05</span>
+              <h3>Palak Patta Chaat</h3>
+              <p>Crisp spinach leaves, layered with tangy chutneys.</p>
+            </div>
+          </article>
+
+          <article class="dish" data-index="6">
+            <div class="dish__img"><img src="images/food-bhel.jpg" alt="Street-style chaat platter with sev and pomegranate" loading="lazy"></div>
+            <div class="dish__info">
+              <span class="dish__num">06</span>
+              <h3>Street-Style Chaat</h3>
+              <p>A burst of textures in every bite.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="dishes__nav">
+        <div class="dishes__progress" aria-hidden="true">
+          <span class="dishes__count"><em id="dishNow">01</em> / <em id="dishTotal">06</em></span>
+          <div class="dishes__bar"><i id="dishBarFill"></i></div>
+        </div>
+        <div class="dishes__arrows">
+          <button id="dishPrev" aria-label="Previous dish"><i class="arrow arrow--left"></i></button>
+          <button id="dishNext" aria-label="Next dish"><i class="arrow"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENU ============ -->
+  <section class="menu" id="menu">
+    <div class="menu__head">
+      <p class="eyebrow">Explore</p>
+      <h2 class="h2">Our Menu</h2>
+      <p class="menu__intro">Quality food, honestly priced — from comforting North Indian classics to Italian and Continental favourites.</p>
+    </div>
+
+    <div class="menu__grid">
+      <a class="menu-card" href="https://www.zomato.com/ahmedabad/signature-kitchen-gota" target="_blank" rel="noopener" data-cursor="VIEW">
+        <span class="menu-card__img" style="background-image:url('images/food-cigar-roll.jpg')"></span>
+        <span class="menu-card__body">
+          <span class="menu-card__title">Starters</span>
+          <span class="menu-card__link">Explore Selection <i class="arrow"></i></span>
+        </span>
+      </a>
+      <a class="menu-card" href="https://www.zomato.com/ahmedabad/signature-kitchen-gota" target="_blank" rel="noopener" data-cursor="VIEW">
+        <span class="menu-card__img" style="background-image:url('images/food-kofta.jpg')"></span>
+        <span class="menu-card__body">
+          <span class="menu-card__title">North Indian</span>
+          <span class="menu-card__link">Explore Selection <i class="arrow"></i></span>
+        </span>
+      </a>
+      <a class="menu-card" href="https://www.zomato.com/ahmedabad/signature-kitchen-gota" target="_blank" rel="noopener" data-cursor="VIEW">
+        <span class="menu-card__img" style="background-image:url('images/food-paneer.jpg')"></span>
+        <span class="menu-card__body">
+          <span class="menu-card__title">Continental</span>
+          <span class="menu-card__link">Explore Selection <i class="arrow"></i></span>
+        </span>
+      </a>
+      <a class="menu-card" href="https://www.zomato.com/ahmedabad/signature-kitchen-gota" target="_blank" rel="noopener" data-cursor="VIEW">
+        <span class="menu-card__img" style="background-image:url('images/food-pasta.jpg')"></span>
+        <span class="menu-card__body">
+          <span class="menu-card__title">Italian</span>
+          <span class="menu-card__link">Explore Selection <i class="arrow"></i></span>
+        </span>
+      </a>
+      <a class="menu-card" href="https://www.zomato.com/ahmedabad/signature-kitchen-gota" target="_blank" rel="noopener" data-cursor="VIEW">
+        <span class="menu-card__img" style="background-image:url('images/food-chaat.jpg')"></span>
+        <span class="menu-card__body">
+          <span class="menu-card__title">Main Course</span>
+          <span class="menu-card__link">Explore Selection <i class="arrow"></i></span>
+        </span>
+      </a>
+      <a class="menu-card" href="https://www.zomato.com/ahmedabad/signature-kitchen-gota" target="_blank" rel="noopener" data-cursor="VIEW">
+        <span class="menu-card__img" style="background-image:url('images/food-bhel.jpg')"></span>
+        <span class="menu-card__body">
+          <span class="menu-card__title">Desserts</span>
+          <span class="menu-card__link">Explore Selection <i class="arrow"></i></span>
+        </span>
+      </a>
+      <a class="menu-card menu-card--wide" href="https://www.zomato.com/ahmedabad/signature-kitchen-gota" target="_blank" rel="noopener" data-cursor="VIEW">
+        <span class="menu-card__img" style="background-image:url('images/interior-detail.jpg')"></span>
+        <span class="menu-card__body">
+          <span class="menu-card__title">Mocktails</span>
+          <span class="menu-card__link">Explore Selection <i class="arrow"></i></span>
+        </span>
+      </a>
+    </div>
+
+    <div class="menu__cta">
+      <a href="https://www.zomato.com/ahmedabad/signature-kitchen-gota" target="_blank" rel="noopener" class="btn btn--primary" data-cursor="VIEW">
+        <span>View Full Menu</span><i class="arrow"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="experience" id="experience">
+    <div class="experience__head">
+      <p class="eyebrow">The Ambience</p>
+      <h2 class="h2">An Ambience Made For<br>Staying A Little Longer.</h2>
+    </div>
+
+    <div class="experience__scroller" id="expScroller">
+      <div class="experience__track">
+        <figure class="exp-frame exp-frame--tall">
+          <img src="images/interior-window.jpg" alt="Window-side seating with warm natural light" loading="lazy">
+          <figcaption>Window-Side Seating</figcaption>
+        </figure>
+        <figure class="exp-frame">
+          <img src="images/interior-detail.jpg" alt="Sculpted arches and cane chairs in the dining hall" loading="lazy">
+          <figcaption>Sculpted Interiors</figcaption>
+        </figure>
+        <figure class="exp-frame exp-frame--tall">
+          <img src="images/interior-night.jpg" alt="Warm pendant lighting over dinner tables at night" loading="lazy">
+          <figcaption>Evening Ambience</figcaption>
+        </figure>
+        <figure class="exp-frame">
+          <img src="images/interior-dining.jpg" alt="Spacious family dining area with cane furniture" loading="lazy">
+          <figcaption>Family Seating</figcaption>
+        </figure>
+        <figure class="exp-frame exp-frame--tall">
+          <img src="images/staff.jpg" alt="Signature Kitchen's attentive service staff" loading="lazy">
+          <figcaption>Attentive Service</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAMILY ============ -->
+  <section class="family">
+    <div class="family__head">
+      <p class="eyebrow eyebrow--light">Gatherings</p>
+      <h2 class="h2 h2--light">Made For Every Kind<br>Of Gathering.</h2>
+      <p class="family__body">From relaxed family lunches to evenings with friends, Signature Kitchen is designed around good food and even better company.</p>
+    </div>
+
+    <div class="family__grid">
+      <div class="family-card">
+        <span class="family-card__num">01</span>
+        <h3>Family Dinner</h3>
+      </div>
+      <div class="family-card">
+        <span class="family-card__num">02</span>
+        <h3>Weekend Lunch</h3>
+      </div>
+      <div class="family-card">
+        <span class="family-card__num">03</span>
+        <h3>Friends &amp; Conversations</h3>
+      </div>
+      <div class="family-card">
+        <span class="family-card__num">04</span>
+        <h3>Special Occasions</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="reviews" id="reviews">
+    <div class="reviews__head">
+      <p class="eyebrow">In Their Words</p>
+      <h2 class="h2">What Our Guests Say</h2>
+      <div class="reviews__badge">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <span>500+ 5-Star Ratings</span>
+      </div>
+    </div>
+
+    <div class="reviews__track-wrap">
+      <div class="reviews__track" id="reviewsTrack">
+        <article class="review-card">
+          <span class="review-card__quote" aria-hidden="true">&#8220;</span>
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <p>Very good food in terms of taste and quality. Staff was very well behaved and overall service was very good. I will surely visit again</p>
+          <span class="review-card__name">Jenil Pandya</span>
+        </article>
+        <article class="review-card">
+          <span class="review-card__quote" aria-hidden="true">&#8220;</span>
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <p>Simply superb and delicious dishes. Must try Ravioli and malai kofta</p>
+          <span class="review-card__name">Deepakkumar Parmar</span>
+        </article>
+        <article class="review-card">
+          <span class="review-card__quote" aria-hidden="true">&#8220;</span>
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <p>The food was good and definitely worth trying. The taste and quality were impressive. However, the service was a bit slow, which could be improved.</p>
+          <span class="review-card__name">Krunal Rathi</span>
+        </article>
+        <article class="review-card">
+          <span class="review-card__quote" aria-hidden="true">&#8220;</span>
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <p>Nice place to visit, can try Palak patta chat, Mocktail, sizzler. Kushvant and other staff confident in service and suggestions.</p>
+          <span class="review-card__name">Param Dave</span>
+        </article>
+      </div>
+    </div>
+
+    <div class="reviews__controls">
+      <button id="revPrev" aria-label="Previous review"><i class="arrow arrow--left"></i></button>
+      <button id="revNext" aria-label="Next review"><i class="arrow"></i></button>
+    </div>
+  </section>
+
+  <!-- ============ DINERS SAY ============ -->
+  <section class="diners">
+    <p class="diners__lede">
+      Diners say this restaurant offers <span class="hl">delicious and high-quality food</span>, with many highlighting dishes like Mexican Cigar Roll, Baked Macaroni with Pineapple, and Signature Smoky Paneer. They also mention the <span class="hl">pleasant ambience</span> and the <span class="hl">polite, attentive staff</span> who provide excellent service.
+    </p>
+    <div class="diners__tags">
+      <span>Delicious Food</span>
+      <span>High Quality</span>
+      <span>Pleasant Ambience</span>
+      <span>Polite Staff</span>
+      <span>Excellent Service</span>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="gallery" id="gallery">
+    <div class="gallery__head">
+      <p class="eyebrow">Gallery</p>
+      <h2 class="h2">A Closer Look</h2>
+    </div>
+
+    <div class="gallery__grid" id="galleryGrid">
+      <button class="g-item g-item--tall" data-full="images/exterior-signage-day.jpg" data-cursor="VIEW">
+        <img src="images/exterior-signage-day.jpg" alt="Signature Kitchen storefront and signage, daytime" loading="lazy">
+        <span class="g-item__cap">Signature Kitchen · Storefront</span>
+      </button>
+      <button class="g-item" data-full="images/food-paneer.jpg" data-cursor="VIEW">
+        <img src="images/food-paneer.jpg" alt="Signature Smoky Paneer skewers" loading="lazy">
+        <span class="g-item__cap">Signature Smoky Paneer</span>
+      </button>
+      <button class="g-item" data-full="images/interior-dining.jpg" data-cursor="VIEW">
+        <img src="images/interior-dining.jpg" alt="Dining hall interior" loading="lazy">
+        <span class="g-item__cap">The Dining Hall</span>
+      </button>
+      <button class="g-item g-item--wide" data-full="images/exterior-day.jpg" data-cursor="VIEW">
+        <img src="images/exterior-day.jpg" alt="Signature Kitchen exterior facade" loading="lazy">
+        <span class="g-item__cap">Our Facade</span>
+      </button>
+      <button class="g-item" data-full="images/food-chaat.jpg" data-cursor="VIEW">
+        <img src="images/food-chaat.jpg" alt="Palak Patta Chaat" loading="lazy">
+        <span class="g-item__cap">Palak Patta Chaat</span>
+      </button>
+      <button class="g-item g-item--tall" data-full="images/interior-night.jpg" data-cursor="VIEW">
+        <img src="images/interior-night.jpg" alt="Restaurant interior at night with warm lighting" loading="lazy">
+        <span class="g-item__cap">Evenings Here</span>
+      </button>
+      <button class="g-item" data-full="images/family-dining.jpg" data-cursor="VIEW">
+        <img src="images/family-dining.jpg" alt="Family dining together" loading="lazy">
+        <span class="g-item__cap">Good Company</span>
+      </button>
+      <button class="g-item" data-full="images/food-pasta.jpg" data-cursor="VIEW">
+        <img src="images/food-pasta.jpg" alt="Ravioli pasta" loading="lazy">
+        <span class="g-item__cap">Ravioli</span>
+      </button>
+      <button class="g-item g-item--wide" data-full="images/exterior-signage-night.jpg" data-cursor="VIEW">
+        <img src="images/exterior-signage-night.jpg" alt="Signature Kitchen signage lit up at night" loading="lazy">
+        <span class="g-item__cap">Signature Kitchen At Night</span>
+      </button>
+      <button class="g-item" data-full="images/food-kofta.jpg" data-cursor="VIEW">
+        <img src="images/food-kofta.jpg" alt="Malai Kofta" loading="lazy">
+        <span class="g-item__cap">Malai Kofta</span>
+      </button>
+      <button class="g-item" data-full="images/interior-detail.jpg" data-cursor="VIEW">
+        <img src="images/interior-detail.jpg" alt="Interior design detail with arches" loading="lazy">
+        <span class="g-item__cap">Design Details</span>
+      </button>
+      <button class="g-item g-item--tall" data-full="images/staff.jpg" data-cursor="VIEW">
+        <img src="images/staff.jpg" alt="Signature Kitchen staff" loading="lazy">
+        <span class="g-item__cap">Our Team</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close">&times;</button>
+    <img id="lightboxImg" src="" alt="">
+  </div>
+
+  <!-- ============ VISIT / LOCATION ============ -->
+  <section class="visit" id="visit">
+    <div class="visit__inner">
+      <div class="visit__info">
+        <p class="eyebrow">Find Us</p>
+        <h2 class="h2">Come Find Us.</h2>
+
+        <div class="visit__block">
+          <h4>Signature Kitchen</h4>
+          <p>1st Floor, Magnet Luxuria<br>106, Gota – Jagatpur Rd<br>Gota, Ahmedabad, Gujarat 382481</p>
+        </div>
+
+        <div class="visit__block">
+          <h4>Hours</h4>
+          <p>12:00 PM – 3:00 PM<br>6:00 PM – 11:00 PM</p>
+        </div>
+
+        <div class="visit__actions">
+          <a href="https://www.google.com/maps/search/?api=1&query=Signature+Kitchen+Magnet+Luxuria+Gota+Jagatpur+Rd+Ahmedabad+Gujarat+382481" target="_blank" rel="noopener" class="btn btn--primary" data-cursor="OPEN">
+            <span>Get Directions</span><i class="arrow"></i>
+          </a>
+          <a href="tel:+919898148202" class="btn btn--outline" data-cursor="OPEN">
+            <span>Call Now</span>
+          </a>
+        </div>
+      </div>
+
+      <a class="visit__map" href="https://www.google.com/maps/search/?api=1&query=Signature+Kitchen+Magnet+Luxuria+Gota+Jagatpur+Rd+Ahmedabad+Gujarat+382481" target="_blank" rel="noopener" data-cursor="OPEN">
+        <div class="visit__map-inner">
+          <span class="visit__pin">
+            <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s7-7.58 7-13A7 7 0 1 0 5 9c0 5.42 7 13 7 13z"/><circle cx="12" cy="9" r="2.4"/></svg>
+          </span>
+          <span class="visit__map-label">Gota, Ahmedabad</span>
+          <span class="visit__map-cta">Open in Google Maps →</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ ORDER ONLINE ============ -->
+  <section class="order">
+    <div class="order__bg" style="background-image:url('images/food-cigar-roll.jpg')"></div>
+    <div class="order__scrim"></div>
+    <div class="order__content">
+      <p class="eyebrow eyebrow--light">At Home</p>
+      <h2 class="h2 h2--light">Craving Signature<br>Kitchen At Home?</h2>
+      <div class="order__actions">
+        <a href="https://www.zomato.com/ahmedabad/signature-kitchen-gota" target="_blank" rel="noopener" class="btn btn--primary" data-cursor="ORDER">
+          <span>Order on Zomato</span><i class="arrow"></i>
+        </a>
+        <a href="https://www.swiggy.com/city/ahmedabad/signature-kitchen-gota-rest1314039" target="_blank" rel="noopener" class="btn btn--ghost-light" data-cursor="ORDER">
+          <span>Order on Swiggy</span><i class="arrow"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="finalcta">
+    <div class="finalcta__bg" style="background-image:url('images/interior-night.jpg')"></div>
+    <div class="finalcta__scrim"></div>
+    <div class="finalcta__content">
+      <h2 class="h2 h2--light">Your Table<br>Is Waiting.</h2>
+      <p>Good food. Warm ambience. Moments worth remembering.</p>
+      <div class="finalcta__actions">
+        <a href="https://www.google.com/maps/search/?api=1&query=Signature+Kitchen+Magnet+Luxuria+Gota+Jagatpur+Rd+Ahmedabad+Gujarat+382481" target="_blank" rel="noopener" class="btn btn--outline-light" data-cursor="OPEN"><span>Get Directions</span></a>
+        <a href="tel:+919898148202" class="btn btn--outline-light" data-cursor="OPEN"><span>Call Now</span></a>
+        <a href="https://www.zomato.com/ahmedabad/signature-kitchen-gota" target="_blank" rel="noopener" class="btn btn--primary" data-cursor="ORDER"><span>Order Online</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__top">
+    <div class="footer__brand">
+      <span class="footer__logo">Signature Kitchen</span>
+      <span class="footer__tag">The Place of Flavours</span>
+    </div>
+
+    <div class="footer__col">
+      <h5>Visit</h5>
+      <p>1st Floor, Magnet Luxuria<br>106, Gota – Jagatpur Rd<br>Gota, Ahmedabad, Gujarat 382481</p>
+      <p><a href="tel:+919898148202">09898 148 202</a></p>
+    </div>
+
+    <div class="footer__col">
+      <h5>Hours</h5>
+      <p>12:00 PM – 3:00 PM<br>6:00 PM – 11:00 PM</p>
+    </div>
+
+    <div class="footer__col">
+      <h5>Explore</h5>
+      <a href="#menu">Menu</a>
+      <a href="#experience">Experience</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#gallery">Gallery</a>
+    </div>
+
+    <div class="footer__col">
+      <h5>Order &amp; Directions</h5>
+      <a href="https://www.zomato.com/ahmedabad/signature-kitchen-gota" target="_blank" rel="noopener">Zomato</a>
+      <a href="https://www.swiggy.com/city/ahmedabad/signature-kitchen-gota-rest1314039" target="_blank" rel="noopener">Swiggy</a>
+      <a href="https://www.google.com/maps/search/?api=1&query=Signature+Kitchen+Magnet+Luxuria+Gota+Jagatpur+Rd+Ahmedabad+Gujarat+382481" target="_blank" rel="noopener">Google Maps</a>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <span>&copy; <span id="year"></span> Signature Kitchen, Gota, Ahmedabad.</span>
+    <span>5.0 ★ · 500+ Ratings</span>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
